@@ -1,0 +1,284 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+ARDIANS	ARDIANSApp.java	/^package ARDIANS;$/;"	p
+ARDIANS	AboutDialog.java	/^package ARDIANS;$/;"	p
+ARDIANS	ControlProgram.java	/^package ARDIANS;$/;"	p
+ARDIANS	CustomDataRecord.java	/^package ARDIANS;$/;"	p
+ARDIANS	ExecutionTask.java	/^package ARDIANS;$/;"	p
+ARDIANS	FullCustomDataDisplay.java	/^package ARDIANS;$/;"	p
+ARDIANS	MedDentalRecord.java	/^package ARDIANS;$/;"	p
+ARDIANS	MedicalHistory.java	/^package ARDIANS;$/;"	p
+ARDIANS	PersonalInfo.java	/^package ARDIANS;$/;"	p
+ARDIANS	PersonalRecord.java	/^package ARDIANS;$/;"	p
+ARDIANS	PolygonButton.java	/^package ARDIANS;$/;"	p
+ARDIANS	RoundButton.java	/^package ARDIANS;$/;"	p
+ARDIANSApp	ARDIANSApp.java	/^    public ARDIANSApp(String argv[]) throws Exception$/;"	m	class:ARDIANSApp
+ARDIANSApp	ARDIANSApp.java	/^public class ARDIANSApp extends JTabbedPane$/;"	c
+AboutDialog	AboutDialog.java	/^    public AboutDialog()$/;"	m	class:AboutDialog
+AboutDialog	AboutDialog.java	/^class AboutDialog extends JDialog$/;"	c
+Address	PersonalInfo.java	/^    private JLabel Address;$/;"	f	class:PersonalInfo	file:
+Address	PersonalRecord.java	/^    private String Address;$/;"	f	class:PersonalRecord	file:
+AddressField	PersonalInfo.java	/^    private JTextField AddressField;$/;"	f	class:PersonalInfo	file:
+ArrSize	FullCustomDataDisplay.java	/^    private static int ArrSize = 330;$/;"	f	class:FullCustomDataDisplay	file:
+ArrSize	MedicalHistory.java	/^    private static int ArrSize = 40;$/;"	f	class:MedicalHistory	file:
+ArrSize	PersonalInfo.java	/^    private static int ArrSize = 6; \/\/private member$/;"	f	class:PersonalInfo	file:
+CommentFileName	MedicalHistory.java	/^    private String CommentFileName;$/;"	f	class:MedicalHistory	file:
+ControlProgram	ControlProgram.java	/^    public ControlProgram()$/;"	m	class:ControlProgram
+ControlProgram	ControlProgram.java	/^public class ControlProgram extends JPanel$/;"	c
+CustomDataRecord	CustomDataRecord.java	/^    public CustomDataRecord()$/;"	m	class:CustomDataRecord
+CustomDataRecord	CustomDataRecord.java	/^    public CustomDataRecord(String widget_name_arg, $/;"	m	class:CustomDataRecord
+CustomDataRecord	CustomDataRecord.java	/^public class CustomDataRecord$/;"	c
+ExecutionTask	ExecutionTask.java	/^    public ExecutionTask(String param)$/;"	m	class:ExecutionTask
+ExecutionTask	ExecutionTask.java	/^public class ExecutionTask implements Runnable$/;"	c
+FieldName	MedicalHistory.java	/^    private JLabel FieldName[] = new JLabel[ArrSize];$/;"	f	class:MedicalHistory	file:
+FullCustomDataDisplay	FullCustomDataDisplay.java	/^    public FullCustomDataDisplay() $/;"	m	class:FullCustomDataDisplay
+FullCustomDataDisplay	FullCustomDataDisplay.java	/^    public FullCustomDataDisplay(String FileName)$/;"	m	class:FullCustomDataDisplay
+FullCustomDataDisplay	FullCustomDataDisplay.java	/^public class FullCustomDataDisplay extends JPanel$/;"	c
+Insurance	PersonalRecord.java	/^    private String Insurance;$/;"	f	class:PersonalRecord	file:
+LfileName	ARDIANSApp.java	/^    static String LfileName = "";$/;"	f	class:ARDIANSApp
+LfileName	FullCustomDataDisplay.java	/^    private String LfileName = "";$/;"	f	class:FullCustomDataDisplay	file:
+MedDentalRecord	MedDentalRecord.java	/^    public MedDentalRecord()$/;"	m	class:MedDentalRecord
+MedDentalRecord	MedDentalRecord.java	/^public class MedDentalRecord$/;"	c
+MedicalHistory	MedicalHistory.java	/^    public MedicalHistory(String FileName)$/;"	m	class:MedicalHistory
+MedicalHistory	MedicalHistory.java	/^public class MedicalHistory extends JPanel$/;"	c
+Name	PersonalInfo.java	/^    private JLabel Name;$/;"	f	class:PersonalInfo	file:
+Name	PersonalRecord.java	/^    private String Name;$/;"	f	class:PersonalRecord	file:
+NameField	PersonalInfo.java	/^    private JTextField NameField;$/;"	f	class:PersonalInfo	file:
+NoBox	MedDentalRecord.java	/^    private Boolean NoBox;$/;"	f	class:MedDentalRecord	file:
+NoBox	MedicalHistory.java	/^    private JCheckBox NoBox[] = new JCheckBox[ArrSize];$/;"	f	class:MedicalHistory	file:
+NoBoxVar	MedicalHistory.java	/^    private Boolean NoBoxVar[] = new Boolean[ArrSize];$/;"	f	class:MedicalHistory	file:
+NumStr	MedicalHistory.java	/^    private String NumStr[] = {"0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", $/;"	f	class:MedicalHistory	file:
+PersonalInfo	PersonalInfo.java	/^    public PersonalInfo(String FileName)$/;"	m	class:PersonalInfo
+PersonalInfo	PersonalInfo.java	/^public class PersonalInfo extends JPanel$/;"	c
+PersonalRecord	PersonalRecord.java	/^    public PersonalRecord()$/;"	m	class:PersonalRecord
+PersonalRecord	PersonalRecord.java	/^    public PersonalRecord(String NameParam, $/;"	m	class:PersonalRecord
+PersonalRecord	PersonalRecord.java	/^public class PersonalRecord$/;"	c
+Phone	PersonalInfo.java	/^    private JLabel Phone;$/;"	f	class:PersonalInfo	file:
+Phone	PersonalRecord.java	/^    private String Phone;$/;"	f	class:PersonalRecord	file:
+PhoneField	PersonalInfo.java	/^    private JTextField PhoneField;$/;"	f	class:PersonalInfo	file:
+PolygonButton	PolygonButton.java	/^    public PolygonButton(Polygon p) $/;"	m	class:PolygonButton
+PolygonButton	PolygonButton.java	/^public class PolygonButton extends AbstractButton $/;"	c
+PolygonButtonUI	PolygonButton.java	/^    public static class PolygonButtonUI extends BasicButtonUI $/;"	c	class:PolygonButton
+ReadFromFile	CustomDataRecord.java	/^    public CustomDataRecord ReadFromFile(Scanner input)$/;"	m	class:CustomDataRecord
+ReadFromFile	PersonalRecord.java	/^    public PersonalRecord ReadFromFile(Scanner input)$/;"	m	class:PersonalRecord
+RoundButton	RoundButton.java	/^    public RoundButton()$/;"	m	class:RoundButton
+RoundButton	RoundButton.java	/^    public RoundButton(String label) $/;"	m	class:RoundButton
+RoundButton	RoundButton.java	/^public class RoundButton extends Component $/;"	c
+State	PersonalInfo.java	/^    private JLabel State;$/;"	f	class:PersonalInfo	file:
+State	PersonalRecord.java	/^    private String State;$/;"	f	class:PersonalRecord	file:
+StateField	PersonalInfo.java	/^    private JTextField StateField;$/;"	f	class:PersonalInfo	file:
+WriteCommentFile	MedicalHistory.java	/^    public void WriteCommentFile()$/;"	m	class:MedicalHistory
+WriteConfigFile	FullCustomDataDisplay.java	/^    public void WriteConfigFile()$/;"	m	class:FullCustomDataDisplay
+WriteMedHistFile	MedicalHistory.java	/^    public void WriteMedHistFile()$/;"	m	class:MedicalHistory
+WriteNotesFile	FullCustomDataDisplay.java	/^    public void WriteNotesFile(String FileName)$/;"	m	class:FullCustomDataDisplay
+WritePersonal	PersonalInfo.java	/^    public void WritePersonal()$/;"	m	class:PersonalInfo
+WriteToFile	PersonalRecord.java	/^    public void WriteToFile(Formatter output)$/;"	m	class:PersonalRecord
+Xpos	FullCustomDataDisplay.java	/^    private static int Xpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+YesBox	MedDentalRecord.java	/^    private Boolean YesBox;$/;"	f	class:MedDentalRecord	file:
+YesBox	MedicalHistory.java	/^    private JCheckBox YesBox[] = new JCheckBox[ArrSize];$/;"	f	class:MedicalHistory	file:
+YesBoxVar	MedicalHistory.java	/^    private Boolean YesBoxVar[] = new Boolean[ArrSize];$/;"	f	class:MedicalHistory	file:
+Ypos	FullCustomDataDisplay.java	/^    private static int Ypos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+Zip	PersonalInfo.java	/^    private JLabel Zip;$/;"	f	class:PersonalInfo	file:
+Zip	PersonalRecord.java	/^    private String Zip;$/;"	f	class:PersonalRecord	file:
+ZipField	PersonalInfo.java	/^    private JTextField ZipField;$/;"	f	class:PersonalInfo	file:
+actionListener	RoundButton.java	/^    ActionListener actionListener;     \/\/ Post action events to listeners$/;"	f	class:RoundButton
+actionPerformed	ARDIANSApp.java	/^    public void actionPerformed(ActionEvent ae)$/;"	m	class:ARDIANSApp
+actionPerformed	ControlProgram.java	/^    public void actionPerformed(ActionEvent ae)$/;"	m	class:ControlProgram
+actionPerformed	FullCustomDataDisplay.java	/^    public void actionPerformed(ActionEvent ae)$/;"	m	class:FullCustomDataDisplay
+addActionListener	RoundButton.java	/^    public void addActionListener(ActionListener listener) $/;"	m	class:RoundButton
+bHeight	FullCustomDataDisplay.java	/^    private static int bHeight[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+bWidth	FullCustomDataDisplay.java	/^    private static int bWidth[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+bXpos	FullCustomDataDisplay.java	/^    private static int bXpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+bYpos	FullCustomDataDisplay.java	/^    private static int bYpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+bcounter	FullCustomDataDisplay.java	/^    private static int bcounter;$/;"	f	class:FullCustomDataDisplay	file:
+bname	FullCustomDataDisplay.java	/^    private static String bname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+buttonArr	FullCustomDataDisplay.java	/^    private JButton buttonArr[] = new JButton[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+buttonCmd	ControlProgram.java	/^    private String buttonCmd [] = new String [5];$/;"	f	class:ControlProgram	file:
+buttonCmd	MedicalHistory.java	/^    private String buttonCmd [] = new String [5];$/;"	f	class:MedicalHistory	file:
+buttonColors	ControlProgram.java	/^    Color buttonColors[] = { Color.GRAY, Color.CYAN, Color.GREEN, Color.MAGENTA, Color.ORANGE, Color.PINK, Color.RED, Color.YELLOW };$/;"	f	class:ControlProgram
+buttonColors	FullCustomDataDisplay.java	/^    Color buttonColors[] = { Color.WHITE, Color.BLUE, Color.RED, Color.BLACK, Color.ORANGE, Color.PINK, Color.GREEN, Color.YELLOW };$/;"	f	class:FullCustomDataDisplay
+buttonColors	MedicalHistory.java	/^    Color buttonColors[] = { Color.GRAY, Color.CYAN, Color.GREEN, Color.MAGENTA, Color.ORANGE, Color.PINK, Color.RED, Color.YELLOW };$/;"	f	class:MedicalHistory
+buttonLabelIndex	ControlProgram.java	/^    int buttonLabelIndex = 0;$/;"	f	class:ControlProgram
+buttonLabelIndex	MedicalHistory.java	/^    int buttonLabelIndex = 0;$/;"	f	class:MedicalHistory
+closeFile	FullCustomDataDisplay.java	/^    public void closeFile()$/;"	m	class:FullCustomDataDisplay
+closeFile	MedicalHistory.java	/^    public void closeFile()$/;"	m	class:MedicalHistory
+closeFile	PersonalInfo.java	/^    public void closeFile()$/;"	m	class:PersonalInfo
+cmdorganizer	ControlProgram.java	/^    private JButton cmdorganizer;$/;"	f	class:ControlProgram	file:
+cmdpcu1	ControlProgram.java	/^    private JButton cmdpcu1;$/;"	f	class:ControlProgram	file:
+cmdpcu2	ControlProgram.java	/^    private JButton cmdpcu2;$/;"	f	class:ControlProgram	file:
+contains	PolygonButton.java	/^        public boolean contains(JComponent c, int x, int y) $/;"	m	class:PolygonButton.PolygonButtonUI
+contains	RoundButton.java	/^    public boolean contains(int x, int y) $/;"	m	class:RoundButton
+counter	ControlProgram.java	/^    public static int counter;$/;"	f	class:ControlProgram
+counter	FullCustomDataDisplay.java	/^    private static int counter;$/;"	f	class:FullCustomDataDisplay	file:
+counter	MedicalHistory.java	/^    public static int counter;$/;"	f	class:MedicalHistory
+cp	ControlProgram.java	/^    private Container cp; \/\/ our contentpane$/;"	f	class:ControlProgram	file:
+cp	MedicalHistory.java	/^    private Container cp; \/\/ our contentpane$/;"	f	class:MedicalHistory	file:
+cup	FullCustomDataDisplay.java	/^    private ImageIcon cup[] = new ImageIcon[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+datax_anchor	FullCustomDataDisplay.java	/^    private static int datax_anchor[] = {0, 0, 3, 3, 0};$/;"	f	class:FullCustomDataDisplay	file:
+datax_bridge	FullCustomDataDisplay.java	/^    private static int datax_bridge[] = {0, 50, 50, 47, 47, 3, 3, 0, 0};$/;"	f	class:FullCustomDataDisplay	file:
+datax_east	FullCustomDataDisplay.java	/^    private static double datax_east[] = {26.34, 27.07, 27.73, 28.31, 28.82, 29.24, 29.57, 29.81, 29.95, 30, 29.95, 29.81, 29.57, 29.24, 28.82, 28.31,$/;"	f	class:FullCustomDataDisplay	file:
+datax_north	FullCustomDataDisplay.java	/^    private static double datax_north[] = {20, 21.47, 22.93, 24.35, 25.74, 27.07, 28.33, 29.52, 25.56, 24.71, 23.83, 22.9, 21.95, 20.98, 20, 19.02,$/;"	f	class:FullCustomDataDisplay	file:
+datax_south	FullCustomDataDisplay.java	/^    private static double datax_south[] = {13.66, 14.44, 15.29, 16.17, 17.1, 18.05, 19.02, 20, 20.98, 21.95, 22.9, 23.73, 24.71, 25.56, 26.34, 27.07, 27.73, 28.31,$/;"	f	class:FullCustomDataDisplay	file:
+datax_west	FullCustomDataDisplay.java	/^    private static double datax_west[] = {5, 5.07, 5.29, 5.65, 6.14, 6.77, 7.53, 8.4, 9.39, 10.48, 13.66, 12.93, 12.27, 11.69, 11.18, 10.76, 10.43, $/;"	f	class:FullCustomDataDisplay	file:
+datay_anchor	FullCustomDataDisplay.java	/^    private static int datay_anchor[] = {0, 6, 6, 0, 0};$/;"	f	class:FullCustomDataDisplay	file:
+datay_bridge	FullCustomDataDisplay.java	/^    private static int datay_bridge[] = {0, 0, 6, 6, 3, 3, 6, 6, 0};$/;"	f	class:FullCustomDataDisplay	file:
+datay_east	FullCustomDataDisplay.java	/^    private static double datay_east[] = {12.27, 12.93, 13.66, 14.44, 15.29, 16.17, 17.1, 18.05, 19.02, 20, 20.98, 21.95, 22.9, 23.83, 24.71, 25.56,$/;"	f	class:FullCustomDataDisplay	file:
+datay_north	FullCustomDataDisplay.java	/^    private static double datay_north[] = {5, 5.07, 5.29, 5.65, 6.14, 6.77, 7.53, 8.4, 12.27, 11.69, 11.18, 10.76, 10.43, 10.19, 10.05, 10, 10.05,$/;"	f	class:FullCustomDataDisplay	file:
+datay_south	FullCustomDataDisplay.java	/^    private static double datay_south[] = {27.73, 28.31, 28.82, 29.24, 29.57, 29.81, 29.95, 30, 29.95, 29.81, 29.57, 29.24, 28.82, 28.31, 27.73, 27.07, 26.34, 25.56,$/;"	f	class:FullCustomDataDisplay	file:
+datay_west	FullCustomDataDisplay.java	/^    private static double datay_west[] = {20, 21.47, 22.93, 24.35, 25.74, 27.07, 28.33, 29.52, 30.61, 31.6, 27.73, 27.07, 26.34, 25.56, 24.71, 23.83,$/;"	f	class:FullCustomDataDisplay	file:
+defaultUI	PolygonButton.java	/^    private static PolygonButtonUI defaultUI = new PolygonButtonUI();$/;"	f	class:PolygonButton	file:
+dispArea	FullCustomDataDisplay.java	/^    private JTextArea dispArea[] = new JTextArea[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+dispArea	MedicalHistory.java	/^    private JTextArea dispArea[] = new JTextArea[ArrSize];$/;"	f	class:MedicalHistory	file:
+eghl	ARDIANSApp.java	/^    private FullCustomDataDisplay eghl;$/;"	f	class:ARDIANSApp	file:
+enableButton	ControlProgram.java	/^    public void enableButton(int bnumber)$/;"	m	class:ControlProgram
+exec	ExecutionTask.java	/^    static String exec = "";$/;"	f	class:ExecutionTask
+fXpos	FullCustomDataDisplay.java	/^    private static int fXpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+fYpos	FullCustomDataDisplay.java	/^    private static int fYpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+fcounter	FullCustomDataDisplay.java	/^    private static int fcounter;$/;"	f	class:FullCustomDataDisplay	file:
+fname	FullCustomDataDisplay.java	/^    private static String fname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+getAddress	PersonalRecord.java	/^    public String getAddress()$/;"	m	class:PersonalRecord
+getHeight	CustomDataRecord.java	/^    public int getHeight()$/;"	m	class:CustomDataRecord
+getInsurance	PersonalRecord.java	/^    public String getInsurance()$/;"	m	class:PersonalRecord
+getLabel	RoundButton.java	/^    public String getLabel() $/;"	m	class:RoundButton
+getLabelName	CustomDataRecord.java	/^    public String getLabelName()$/;"	m	class:CustomDataRecord
+getMaximumSize	PolygonButton.java	/^        public Dimension getMaximumSize(JComponent c) $/;"	m	class:PolygonButton.PolygonButtonUI
+getMinimumSize	PolygonButton.java	/^        public Dimension getMinimumSize(JComponent c) $/;"	m	class:PolygonButton.PolygonButtonUI
+getMinimumSize	RoundButton.java	/^    public Dimension getMinimumSize() $/;"	m	class:RoundButton
+getName	PersonalRecord.java	/^    public String getName()$/;"	m	class:PersonalRecord
+getNoBox	MedDentalRecord.java	/^    public Boolean getNoBox()$/;"	m	class:MedDentalRecord
+getOrientation	CustomDataRecord.java	/^    public String getOrientation()$/;"	m	class:CustomDataRecord
+getPhone	PersonalRecord.java	/^    public String getPhone()$/;"	m	class:PersonalRecord
+getPolygon	PolygonButton.java	/^    public Polygon getPolygon() $/;"	m	class:PolygonButton
+getPreferredSize	PolygonButton.java	/^        public Dimension getPreferredSize(JComponent c) $/;"	m	class:PolygonButton.PolygonButtonUI
+getPreferredSize	RoundButton.java	/^    public Dimension getPreferredSize() $/;"	m	class:RoundButton
+getState	PersonalRecord.java	/^    public String getState()$/;"	m	class:PersonalRecord
+getVisibility	CustomDataRecord.java	/^    public String getVisibility()$/;"	m	class:CustomDataRecord
+getWidgetName	CustomDataRecord.java	/^    public String getWidgetName()$/;"	m	class:CustomDataRecord
+getWidth	CustomDataRecord.java	/^    public int getWidth()$/;"	m	class:CustomDataRecord
+getXpos	CustomDataRecord.java	/^    public int getXpos()$/;"	m	class:CustomDataRecord
+getYesBox	MedDentalRecord.java	/^    public Boolean getYesBox()$/;"	m	class:MedDentalRecord
+getYpos	CustomDataRecord.java	/^    public int getYpos()$/;"	m	class:CustomDataRecord
+getZip	PersonalRecord.java	/^    public String getZip()$/;"	m	class:PersonalRecord
+height	CustomDataRecord.java	/^    private int height;$/;"	f	class:CustomDataRecord	file:
+input	FullCustomDataDisplay.java	/^    private Scanner input;$/;"	f	class:FullCustomDataDisplay	file:
+input	MedicalHistory.java	/^    private Scanner input;$/;"	f	class:MedicalHistory	file:
+input	PersonalInfo.java	/^    private Scanner input;$/;"	f	class:PersonalInfo	file:
+installDefaults	PolygonButton.java	/^        protected void installDefaults(AbstractButton b) $/;"	m	class:PolygonButton.PolygonButtonUI
+insurance	PersonalInfo.java	/^    private JLabel insurance;$/;"	f	class:PersonalInfo	file:
+insuranceField	PersonalInfo.java	/^    private JTextArea insuranceField;$/;"	f	class:PersonalInfo	file:
+itemStateChanged	MedicalHistory.java	/^    public void itemStateChanged(ItemEvent e)$/;"	m	class:MedicalHistory
+jsp	PersonalInfo.java	/^    private JScrollPane jsp;$/;"	f	class:PersonalInfo	file:
+label	RoundButton.java	/^    String label;                      \/\/ The Button's text$/;"	f	class:RoundButton
+labelArr	FullCustomDataDisplay.java	/^    private JLabel labelArr[] = new JLabel[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+labelName	MedicalHistory.java	/^    private String labelName[] = {"Are you under a physitian's care? if yes since when and why?",\/\/0$/;"	f	class:MedicalHistory	file:
+label_name	CustomDataRecord.java	/^    private String label_name;$/;"	f	class:CustomDataRecord	file:
+lname	FullCustomDataDisplay.java	/^    private static String lname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+lwidgetName	FullCustomDataDisplay.java	/^    private static String lwidgetName[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+main	ARDIANSApp.java	/^    public static void main (String argv[])$/;"	m	class:ARDIANSApp
+main	ControlProgram.java	/^    public static void main (String argv[])$/;"	m	class:ControlProgram
+menubar	ARDIANSApp.java	/^    static JMenuBar menubar = new JMenuBar();$/;"	f	class:ARDIANSApp
+mhdl	ARDIANSApp.java	/^    private MedicalHistory mhdl;$/;"	f	class:ARDIANSApp	file:
+npts_anchor	FullCustomDataDisplay.java	/^    private static int npts_anchor = 5;$/;"	f	class:FullCustomDataDisplay	file:
+npts_bridge	FullCustomDataDisplay.java	/^    private static int npts_bridge = 9;$/;"	f	class:FullCustomDataDisplay	file:
+npts_east	FullCustomDataDisplay.java	/^    private static int npts_east = 39;$/;"	f	class:FullCustomDataDisplay	file:
+npts_north	FullCustomDataDisplay.java	/^    private static int npts_north = 30;$/;"	f	class:FullCustomDataDisplay	file:
+npts_south	FullCustomDataDisplay.java	/^    private static int npts_south = 37;$/;"	f	class:FullCustomDataDisplay	file:
+npts_west	FullCustomDataDisplay.java	/^    private static int npts_west = 39;$/;"	f	class:FullCustomDataDisplay	file:
+offset_east_x	FullCustomDataDisplay.java	/^    private static double offset_east_x = 26.34;$/;"	f	class:FullCustomDataDisplay	file:
+offset_east_y	FullCustomDataDisplay.java	/^    private static double offset_east_y = 8.4;\/\/12.27;$/;"	f	class:FullCustomDataDisplay	file:
+offset_north_x	FullCustomDataDisplay.java	/^    private static double offset_north_x = 9.52;\/\/20;$/;"	f	class:FullCustomDataDisplay	file:
+offset_north_y	FullCustomDataDisplay.java	/^    private static double offset_north_y = 5;$/;"	f	class:FullCustomDataDisplay	file:
+offset_south_x	FullCustomDataDisplay.java	/^    private static double offset_south_x = 10.66; \/\/13.66;$/;"	f	class:FullCustomDataDisplay	file:
+offset_south_y	FullCustomDataDisplay.java	/^    private static double offset_south_y = 27.73;$/;"	f	class:FullCustomDataDisplay	file:
+offset_west_x	FullCustomDataDisplay.java	/^    private static double offset_west_x = 5;$/;"	f	class:FullCustomDataDisplay	file:
+offset_west_y	FullCustomDataDisplay.java	/^    private static double offset_west_y = 10;\/\/20;$/;"	f	class:FullCustomDataDisplay	file:
+openFile	FullCustomDataDisplay.java	/^    public boolean openFile(String FileName)$/;"	m	class:FullCustomDataDisplay
+openFile	MedicalHistory.java	/^    public boolean openFile(String FileName)$/;"	m	class:MedicalHistory
+openFile	PersonalInfo.java	/^    public boolean openFile(String FileName)$/;"	m	class:PersonalInfo
+openFileWr	FullCustomDataDisplay.java	/^    public void openFileWr(String FileName)$/;"	m	class:FullCustomDataDisplay
+openFileWr	MedicalHistory.java	/^    public void openFileWr(String FileName)$/;"	m	class:MedicalHistory
+openFileWr	PersonalInfo.java	/^    public void openFileWr(String FileName)$/;"	m	class:PersonalInfo
+orientation	CustomDataRecord.java	/^    private String orientation;$/;"	f	class:CustomDataRecord	file:
+output	FullCustomDataDisplay.java	/^    private Formatter output; \/\/object used to output text to a file$/;"	f	class:FullCustomDataDisplay	file:
+output	MedicalHistory.java	/^    private Formatter output; \/\/object used to output text to a file$/;"	f	class:MedicalHistory	file:
+output	PersonalInfo.java	/^    private Formatter output; \/\/object used to output text to a file$/;"	f	class:PersonalInfo	file:
+p	PolygonButton.java	/^    private Polygon p;$/;"	f	class:PolygonButton	file:
+paint	PolygonButton.java	/^        public void paint(Graphics g, JComponent c) $/;"	m	class:PolygonButton.PolygonButtonUI
+paint	RoundButton.java	/^    public void paint(Graphics g) $/;"	m	class:RoundButton
+pcu1	ControlProgram.java	/^    private JTextField pcu1;$/;"	f	class:ControlProgram	file:
+pio	ARDIANSApp.java	/^    private PersonalInfo pio;$/;"	f	class:ARDIANSApp	file:
+pressed	RoundButton.java	/^    protected boolean pressed = false; \/\/ true if the button is detented.$/;"	f	class:RoundButton
+processMouseEvent	RoundButton.java	/^    public void processMouseEvent(MouseEvent e) $/;"	m	class:RoundButton
+rHeight	FullCustomDataDisplay.java	/^    private static int rHeight[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+rWidth	FullCustomDataDisplay.java	/^    private static int rWidth[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+rXpos	FullCustomDataDisplay.java	/^    private static int rXpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+rYpos	FullCustomDataDisplay.java	/^    private static int rYpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+rcounter	FullCustomDataDisplay.java	/^    private static int rcounter;$/;"	f	class:FullCustomDataDisplay	file:
+readCommentFile	MedicalHistory.java	/^    public void readCommentFile()$/;"	m	class:MedicalHistory
+readConfigFile	FullCustomDataDisplay.java	/^    public void readConfigFile()$/;"	m	class:FullCustomDataDisplay
+readMedHistFile	MedicalHistory.java	/^    public void readMedHistFile()$/;"	m	class:MedicalHistory
+readNotesFile	FullCustomDataDisplay.java	/^    public void readNotesFile(String FileName)$/;"	m	class:FullCustomDataDisplay
+readPersonal	PersonalInfo.java	/^    public void readPersonal()$/;"	m	class:PersonalInfo
+record	FullCustomDataDisplay.java	/^    private CustomDataRecord record = new CustomDataRecord();$/;"	f	class:FullCustomDataDisplay	file:
+record	MedicalHistory.java	/^    MedDentalRecord record = new MedDentalRecord();$/;"	f	class:MedicalHistory
+record	PersonalInfo.java	/^    PersonalRecord record;$/;"	f	class:PersonalInfo
+removeActionListener	RoundButton.java	/^    public void removeActionListener(ActionListener listener) $/;"	m	class:RoundButton
+risVisible	FullCustomDataDisplay.java	/^    private static String risVisible[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+rname	FullCustomDataDisplay.java	/^    private static String rname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+roundbuttonArr	FullCustomDataDisplay.java	/^    private RoundButton roundbuttonArr[] = new RoundButton[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+run	ExecutionTask.java	/^    public void run()$/;"	m	class:ExecutionTask
+sHeight	FullCustomDataDisplay.java	/^    private static int sHeight[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+sWidth	FullCustomDataDisplay.java	/^    private static int sWidth[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+sXpos	FullCustomDataDisplay.java	/^    private static int sXpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+sYpos	FullCustomDataDisplay.java	/^    private static int sYpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+scounter	FullCustomDataDisplay.java	/^    private static int scounter;$/;"	f	class:FullCustomDataDisplay	file:
+segmentbuttonArr	FullCustomDataDisplay.java	/^    private PolygonButton segmentbuttonArr[] = new PolygonButton[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+setHeight	CustomDataRecord.java	/^    public void setHeight(int heightArg)$/;"	m	class:CustomDataRecord
+setLabel	RoundButton.java	/^    public void setLabel(String label) $/;"	m	class:RoundButton
+setLabelName	CustomDataRecord.java	/^    public void setLabelName(String label_name_arg)$/;"	m	class:CustomDataRecord
+setNoBox	MedDentalRecord.java	/^    public void setNoBox(Boolean NoParam)$/;"	m	class:MedDentalRecord
+setOrientation	CustomDataRecord.java	/^    public void setOrientation(String orientation_arg)$/;"	m	class:CustomDataRecord
+setPolygon	PolygonButton.java	/^    public void setPolygon(Polygon p) $/;"	m	class:PolygonButton
+setState	MedicalHistory.java	/^    void setState()$/;"	m	class:MedicalHistory
+setVisibility	CustomDataRecord.java	/^    public void setVisibility(String visibility_arg)$/;"	m	class:CustomDataRecord
+setWidgetName	CustomDataRecord.java	/^    public void setWidgetName(String widget_name_arg)$/;"	m	class:CustomDataRecord
+setWidth	CustomDataRecord.java	/^    public void setWidth(int widthArg)$/;"	m	class:CustomDataRecord
+setXpos	CustomDataRecord.java	/^    public void setXpos(int xpos)$/;"	m	class:CustomDataRecord
+setYesBox	MedDentalRecord.java	/^    public void setYesBox(Boolean YesParam)$/;"	m	class:MedDentalRecord
+setYpos	CustomDataRecord.java	/^    public void setYpos(int ypos)$/;"	m	class:CustomDataRecord
+sisVisible	FullCustomDataDisplay.java	/^    private static String sisVisible[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+sname	FullCustomDataDisplay.java	/^    private static String sname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+sorientation	FullCustomDataDisplay.java	/^    private static String sorientation[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+tHeight	FullCustomDataDisplay.java	/^    private static int tHeight[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+tWidth	FullCustomDataDisplay.java	/^    private static int tWidth[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+tXpos	FullCustomDataDisplay.java	/^    private static int tXpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+tYpos	FullCustomDataDisplay.java	/^    private static int tYpos[] = new int[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+tcounter	FullCustomDataDisplay.java	/^    private static int tcounter;$/;"	f	class:FullCustomDataDisplay	file:
+textFieldArr	FullCustomDataDisplay.java	/^    private JTextField textFieldArr[] = new JTextField[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+thebox	PersonalInfo.java	/^    private Box thebox;$/;"	f	class:PersonalInfo	file:
+title	ARDIANSApp.java	/^    static String title = "Patient - ";$/;"	f	class:ARDIANSApp
+tname	FullCustomDataDisplay.java	/^    private static String tname[] = new String[ArrSize];$/;"	f	class:FullCustomDataDisplay	file:
+updateUI	PolygonButton.java	/^    public void updateUI() $/;"	m	class:PolygonButton
+visibility	CustomDataRecord.java	/^    private String visibility;$/;"	f	class:CustomDataRecord	file:
+widget_name	CustomDataRecord.java	/^    private String widget_name;$/;"	f	class:CustomDataRecord	file:
+width	CustomDataRecord.java	/^    private int width;$/;"	f	class:CustomDataRecord	file:
+windowActivated	ARDIANSApp.java	/^    public void windowActivated(WindowEvent e)  {}$/;"	m	class:ARDIANSApp
+windowActivated	ControlProgram.java	/^    public void windowActivated(WindowEvent e) { }$/;"	m	class:ControlProgram
+windowClosed	ARDIANSApp.java	/^    public void windowClosed(WindowEvent e) {}$/;"	m	class:ARDIANSApp
+windowClosed	ControlProgram.java	/^    public void windowClosed(WindowEvent e) { }$/;"	m	class:ControlProgram
+windowClosing	ARDIANSApp.java	/^    public void windowClosing(WindowEvent e)$/;"	m	class:ARDIANSApp
+windowClosing	ControlProgram.java	/^    public void windowClosing(WindowEvent e)$/;"	m	class:ControlProgram
+windowDeactivated	ARDIANSApp.java	/^    public void windowDeactivated(WindowEvent e)  {}$/;"	m	class:ARDIANSApp
+windowDeactivated	ControlProgram.java	/^    public void windowDeactivated(WindowEvent e) { }$/;"	m	class:ControlProgram
+windowDeiconified	ARDIANSApp.java	/^    public void windowDeiconified(WindowEvent e)  {}$/;"	m	class:ARDIANSApp
+windowDeiconified	ControlProgram.java	/^    public void windowDeiconified(WindowEvent e) { }$/;"	m	class:ControlProgram
+windowIconified	ARDIANSApp.java	/^    public void windowIconified(WindowEvent e)  {}$/;"	m	class:ARDIANSApp
+windowIconified	ControlProgram.java	/^    public void windowIconified(WindowEvent e) { }$/;"	m	class:ControlProgram
+windowOpened	ARDIANSApp.java	/^    public void windowOpened(WindowEvent e)  {}$/;"	m	class:ARDIANSApp
+windowOpened	ControlProgram.java	/^    public void windowOpened(WindowEvent e) { }$/;"	m	class:ControlProgram
+x	CustomDataRecord.java	/^    private int x;$/;"	f	class:CustomDataRecord	file:
+y	CustomDataRecord.java	/^    private int y;$/;"	f	class:CustomDataRecord	file:

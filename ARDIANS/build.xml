@@ -1,0 +1,39 @@
+<project>
+  
+  <target name="clean">
+    <delete dir="build"/>
+  </target>
+  
+  <target name="compile">
+    <mkdir dir="build/classes"/>
+    <javac srcdir="src" destdir="build/classes"/>
+  </target>
+  
+  <target name="jar" depends="compile">
+    <mkdir dir="build/jar"/>
+    <jar destfile="build/jar/ARDIANS.jar" basedir="build/classes">
+      <manifest>
+        <attribute name="Main-Class" value="ARDIANS.ControlProgram"/>
+      </manifest>
+    </jar>
+  </target>
+  
+  <target name="run" depends="jar,compile">
+    <java jar="build/jar/ARDIANS.jar" fork="true">
+        <jvmarg value="-Xss4m"/>
+    </java>
+  </target>
+  
+  <target name="runc" depends="clean,jar,compile">
+    <java jar="build/jar/ARDIANS.jar" fork="true">
+        <jvmarg value="-Xss4m"/>
+    </java>
+  </target>
+  
+  <target name="exe">
+    <java jar="build/jar/ARDIANS.jar" fork="true">
+        <jvmarg value="-Xss4m"/>
+    </java>
+  </target>
+  
+</project>
